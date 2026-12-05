@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aphorismen</title><style>
+ body{margin:0;background:#f6f4ef;color:#22211f;font:17px/1.6 Georgia,"Times New Roman",serif}
+ .wrap{max-width:47rem;margin:0 auto;padding:1.4rem 1.1rem 4rem}
+ .head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+ h1{font-size:2.1rem;margin:0;line-height:1.15}
+ .sub{color:#6d6a64;margin:.25rem 0 0;font-size:.93rem;max-width:26rem}
+ .tools{text-align:right;flex-shrink:0}
+ a.lang{display:inline-block;margin:0 .25rem .3rem 0;padding:.25rem .6rem;border-radius:999px;text-decoration:none;
+        font:600 12px/1.4 "Segoe UI",system-ui,sans-serif;background:#e8e4dc;color:#4a4844}
+ a.lang.on{background:#22211f;color:#fff}
+ a.acc{display:inline-block;font:600 12px/1.4 "Segoe UI",sans-serif;color:#6d6a64;text-decoration:none;
+       border-bottom:1px solid #cfcabf}
+ a.acc:hover{color:#22211f;border-bottom-color:#22211f}
+ .filters{margin:1.1rem 0 0}
+ .fl{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:0 0 .45rem}
+ .fl>span.lab{font:700 11px/1 "Segoe UI",sans-serif;color:#8a8680;text-transform:uppercase;letter-spacing:.07em;
+              min-width:3.2rem}
+ a.kind{display:inline-block;padding:.32rem .8rem;text-decoration:none;background:#e5e1d8;color:#33322f;
+        font:600 13px/1.4 "Segoe UI",sans-serif}
+ a.kind:first-of-type{border-radius:4px 0 0 4px}
+ a.kind:last-of-type{border-radius:0 4px 4px 0}
+ a.kind.on{background:#2c4550;color:#fff}
+ a.chip{display:inline-block;margin:0 .25rem 0 0;padding:.28rem .7rem;border-radius:999px;text-decoration:none;
+        background:#e8e4dc;color:#33322f;font:600 12px/1.4 "Segoe UI",sans-serif}
+ a.chip.on{background:#22211f;color:#fff}
+ /* white on this gold is 2.42:1, unreadable on a phone outdoors. Dark ink on
+    the same gold is 6.65:1. Hover flips to dark gold with white ink, 4.9:1 */
+ a.act{display:inline-block;padding:.3rem .9rem;border-radius:999px;text-decoration:none;background:#c9a227;
+       color:#22211f;font:700 12px/1.4 "Segoe UI",sans-serif;letter-spacing:.03em}
+ a.act:hover{background:#8a6d1f;color:#fff}
+ a.act.back{background:#e8e4dc;color:#4a4844}
+ a.act.back:hover{background:#22211f;color:#fff}
+ .srch{display:flex;gap:.5rem;margin:1rem 0 1.2rem}
+ .srch input{flex:1;max-width:24rem;font:15px/1.4 "Segoe UI",sans-serif;padding:.4rem .6rem;
+             border:1px solid #cfcabf;border-radius:3px;background:#fff}
+ button,.btn{font:600 14px/1 "Segoe UI",sans-serif;padding:.5rem .95rem;border:0;border-radius:3px;
+             background:#22211f;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+ .card{display:flex;gap:.85rem;background:#fff;border-left:4px solid #999;padding:.75rem .9rem;
+       margin:0 0 .55rem;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+ .own{background:#fffdf5;border-left-style:dashed}
+ .rank{flex:0 0 1.6rem;text-align:right;font:700 13px/1.6 "Segoe UI",sans-serif;color:#6d6a64}
+ .rank.top{color:#b8860b}
+ .txt{flex:1;min-width:0}
+ .txt p{margin:0 0 .3rem;font-size:1.16rem;line-height:1.45}
+ .who{font:600 13px/1.5 "Segoe UI",system-ui,sans-serif;color:#4a4844;letter-spacing:.02em}
+ .sep{color:#b9b4aa;font-size:13px}
+ .src{color:#7a766f;font:italic 13px/1.5 Georgia,"Times New Roman",serif}
+ .tag{display:inline-block;margin-left:.4rem;padding:.1rem .5rem;border-radius:999px;
+      font:600 11px/1.6 "Segoe UI",sans-serif}
+ .side{flex:0 0 8.6rem;text-align:right}
+ .avg{font:700 14px/1.4 "Segoe UI",sans-serif;color:#8a6d1f;white-space:nowrap}
+ .avg .st{font-size:15px;letter-spacing:.05em}
+ .cnt{font:11px/1.4 "Segoe UI",sans-serif;color:#6d6a64}
+ .none{font:11px/1.4 "Segoe UI",sans-serif;color:#b9b4aa}
+ .pick{margin-top:.35rem;white-space:nowrap}
+ .pick span{display:block;font:10px/1.4 "Segoe UI",sans-serif;color:#6d6a64;text-transform:uppercase;letter-spacing:.06em}
+ .pick a{display:inline-block;width:1.55rem;padding:.2rem 0;margin-top:.15rem;border:1px solid #d8d3c8;border-radius:3px;
+         background:#faf8f4;color:#8a6d1f;font:700 12px/1 "Segoe UI",sans-serif;text-decoration:none;text-align:center}
+ .pick a:hover{border-color:#c9a227;background:#fdf6e3}
+ .pick a.hit{background:#c9a227;border-color:#c9a227;color:#22211f}
+ .delrow{margin-top:.4rem}
+ .del{color:#b04a5f;text-decoration:none;font:11px/1.4 "Segoe UI",sans-serif;border-bottom:1px solid #e8cdd2}
+ .del:hover{color:#8f3244;border-bottom-color:#8f3244}
+ .badge{display:inline-block;margin-top:.4rem;padding:.12rem .55rem;border-radius:999px;
+        font:700 10px/1.7 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+ .badge.new{background:#e6efe4;color:#3f6335}
+ .badge.sim{background:#fbf1d8;color:#8a6d1f}
+ .badge.known{background:#f6e3e6;color:#8f3244}
+ .badge.none{background:#eae7e1;color:#6d6a64}
+ .echo{margin-top:.3rem;font:italic 12px/1.5 Georgia,"Times New Roman",serif;color:#7a766f}
+ .date{font:11px/1.5 "Segoe UI",sans-serif;color:#8a8680}
+ .kindhint{margin:.5rem 0 0;font:italic 13px/1.5 Georgia,serif;color:#7a766f}
+ form.panel{background:#fff;padding:.9rem 1rem;margin:0 0 1.1rem;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+ form.panel h2{margin:0 0 .15rem;font:700 15px/1.4 "Segoe UI",sans-serif}
+ form.panel .hint{margin:0 0 .4rem;color:#6d6a64;font-size:.88rem}
+ form.panel label{display:block;font:600 11px/1.4 "Segoe UI",sans-serif;color:#4a4844;margin-top:.5rem;
+                  text-transform:uppercase;letter-spacing:.05em}
+ form.panel input,form.panel select,form.panel textarea{font:15px/1.4 "Segoe UI",sans-serif;padding:.4rem .6rem;
+             border:1px solid #cfcabf;border-radius:3px;width:100%;box-sizing:border-box;margin:.15rem 0 0;background:#fff}
+ .note{color:#8a8680;font-size:.82rem;margin:1.5rem 0 0;border-top:1px solid #ddd8cf;padding-top:.7rem}
+ .err{background:#f6e3e6;border-left:4px solid #b04a5f;padding:.6rem 1rem;margin:0 0 1rem}
+ .ok{background:#e6efe4;border-left:4px solid #4f7942;padding:.6rem 1rem;margin:0 0 1rem}
+ @media (max-width:34rem){ .card{flex-wrap:wrap} .side{flex:1 1 100%;text-align:left;display:flex;gap:.8rem;align-items:center}
+                          .pick{margin-top:0} .pick span{display:inline;margin-right:.4rem} .sub{max-width:none} }
+</style></head>
+<body><div class="wrap">
+<div class="head">
+ <div><h1>Aphorismen</h1><p class="sub">Kurze Dinge, die man behalten m&#246;chte, gesammelt an einem Ort.</p></div>
+ <div class="tools"><a class='lang' href='./index.html'>English</a><a class='lang on' href='./de.html'>Deutsch</a></div>
+</div>
+<div class="filters">
+ <div class="fl"><span class="lab">Art</span><a class='kind on' data-o='all'>Alle</a><a class='kind' data-o='classic'>Ber&#252;hmt</a><a class='kind' data-o='own'>Eigenwerk</a></div>
+ <div class="fl"><span class="lab">Thema</span><a class='chip on' data-c=''>Alle</a><a class='chip' data-c='life'>Leben</a><a class='chip' data-c='work'>Arbeit</a><a class='chip' data-c='school'>Schule</a><a class='chip' data-c='kitchen'>K&#252;che</a><a class='chip' data-c='love'>Liebe</a><a class='chip' data-c='religion'>Glaube</a></div>
+</div>
+<div class="srch"><input id="q" placeholder="in den Aphorismen suchen"><button id="f" type="button">suchen</button></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>1</div><div class='txt'><p>&bdquo;Die Welt ist alles, was der Fall ist.&ldquo;</p><div class='meta'><span class='who'>Ludwig Wittgenstein</span> <span class='sep'>&middot;</span> <span class='src'>Tractatus 1</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>2</div><div class='txt'><p>&bdquo;Wovon man nicht sprechen kann, dar&#252;ber muss man schweigen.&ldquo;</p><div class='meta'><span class='who'>Ludwig Wittgenstein</span> <span class='sep'>&middot;</span> <span class='src'>Tractatus 7</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>3</div><div class='txt'><p>&bdquo;Ein Buch muss die Axt sein f&#252;r das gefrorene Meer in uns.&ldquo;</p><div class='meta'><span class='who'>Franz Kafka</span> <span class='sep'>&middot;</span> <span class='src'>Brief an Oskar Pollak 1904</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>4</div><div class='txt'><p>&bdquo;Was mich nicht umbringt, macht mich st&#228;rker.&ldquo;</p><div class='meta'><span class='who'>Friedrich Nietzsche</span> <span class='sep'>&middot;</span> <span class='src'>G&#246;tzen-D&#228;mmerung</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>5</div><div class='txt'><p>&bdquo;Ohne Musik w&#228;re das Leben ein Irrtum.&ldquo;</p><div class='meta'><span class='who'>Friedrich Nietzsche</span> <span class='sep'>&middot;</span> <span class='src'>G&#246;tzen-D&#228;mmerung</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>6</div><div class='txt'><p>&bdquo;Wir denken selten an das, was wir haben, aber an das, was uns fehlt.&ldquo;</p><div class='meta'><span class='who'>Georg Christoph Lichtenberg</span> <span class='sep'>&middot;</span> <span class='src'>Sudelb&#252;cher</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>7</div><div class='txt'><p>&bdquo;Essen und Trinken h&#228;lt Leib und Seele zusammen.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>8</div><div class='txt'><p>&bdquo;Der Appetit kommt beim Essen.&ldquo;</p><div class='meta'><span class='who'>Rabelais</span> <span class='sep'>&middot;</span> <span class='src'>nach</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>9</div><div class='txt'><p>&bdquo;Ein voller Bauch studiert nicht gern.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>10</div><div class='txt'><p>&bdquo;Liebe geht durch den Magen.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>11</div><div class='txt'><p>&bdquo;Wie man in den Wald hineinruft, so schallt es heraus.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>12</div><div class='txt'><p>&bdquo;Gegens&#228;tze ziehen sich an.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>13</div><div class='txt'><p>&bdquo;Wo man liebt, da ist man daheim.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>14</div><div class='txt'><p>&bdquo;Liebe ist: zwei Einsamkeiten, die sich gegenseitig sch&#252;tzen, begrenzen und gr&#252;&#223;en.&ldquo;</p><div class='meta'><span class='who'>Rainer Maria Rilke</span> <span class='sep'>&middot;</span> <span class='src'>zugeschrieben</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>15</div><div class='txt'><p>&bdquo;In der Liebe ist der Gleichg&#252;ltige immer der St&#228;rkere.&ldquo;</p><div class='meta'><span class='who'>Stendhal</span> <span class='sep'>&middot;</span> <span class='src'>zugeschrieben</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>16</div><div class='txt'><p>&bdquo;Wer liebt, sieht mit der Seele und nicht mit den Augen.&ldquo;</p><div class='meta'><span class='who'>Shakespeare</span> <span class='sep'>&middot;</span> <span class='src'>nach Ein Sommernachtstraum</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div></div></div>
+<div class='card own' data-c='life' data-o='own' style='border-left-color:#6b6b6b'><div class='rank'>17</div><div class='txt'><p>&bdquo;Ein Werkzeug ist so ehrlich wie die Hand, die es sauber ablegt.&ldquo;</p><div class='meta'><span class='who'>die Werkstatt</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Leben</span></div><div class='badge new'>kein Treffer in Wikiquote</div></div></div>
+<div class='card own' data-c='kitchen' data-o='own' style='border-left-color:#c2703d'><div class='rank'>18</div><div class='txt'><p>&bdquo;Ein Rezept ist ein Brief von jemandem, der vor dir Hunger hatte.&ldquo;</p><div class='meta'><span class='who'>die K&#252;che</span><span class='tag' style='background:#c2703d22;color:#c2703d'>K&#252;che</span></div><div class='badge new'>kein Treffer in Wikiquote</div></div></div>
+<div class='card own' data-c='school' data-o='own' style='border-left-color:#3d7ea6'><div class='rank'>19</div><div class='txt'><p>&bdquo;Die Frage, die man nicht zu stellen wagt, ist die, die man am n&#246;tigsten hat.&ldquo;</p><div class='meta'><span class='who'>die Schulstube</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div><div class='badge new'>kein Treffer in Wikiquote</div></div></div>
+<div class='card own' data-c='love' data-o='own' style='border-left-color:#b04a5f'><div class='rank'>20</div><div class='txt'><p>&bdquo;Liebe ist das Einzige, was w&#228;chst, wenn man es weggibt.&ldquo;</p><div class='meta'><span class='who'>die Familie</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Liebe</span></div><div class='badge known'>das hat schon jemand gesagt</div><div class='echo'>&bdquo;Liebe ist das Einzige, was w&#228;chst, wenn man es weggibt&ldquo; &middot; Erich K&#228;stner</div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>21</div><div class='txt'><p>&bdquo;Gott ist tot.&ldquo;</p><div class='meta'><span class='who'>Friedrich Nietzsche</span> <span class='sep'>&middot;</span> <span class='src'>Fr&#246;hliche Wissenschaft 125</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Glaube</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>22</div><div class='txt'><p>&bdquo;Wohin? Immer nach Hause.&ldquo;</p><div class='meta'><span class='who'>Novalis</span> <span class='sep'>&middot;</span> <span class='src'>Hymnen an die Nacht</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Glaube</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>23</div><div class='txt'><p>&bdquo;Es irrt der Mensch, solang er strebt.&ldquo;</p><div class='meta'><span class='who'>Goethe</span> <span class='sep'>&middot;</span> <span class='src'>Faust I</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Glaube</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>24</div><div class='txt'><p>&bdquo;Nur wer die Sehnsucht kennt, wei&#223;, was ich leide.&ldquo;</p><div class='meta'><span class='who'>Goethe</span> <span class='sep'>&middot;</span> <span class='src'>Wilhelm Meisters Lehrjahre</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Glaube</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>25</div><div class='txt'><p>&bdquo;Der Mensch denkt, und Gott lenkt.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Glaube</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>26</div><div class='txt'><p>&bdquo;&#220;bung macht den Meister.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>27</div><div class='txt'><p>&bdquo;Lehrjahre sind keine Herrenjahre.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>28</div><div class='txt'><p>&bdquo;Wer fragt, ist ein Narr f&#252;r f&#252;nf Minuten. Wer nicht fragt, bleibt ein Narr f&#252;r immer.&ldquo;</p><div class='meta'><span class='who'>Sprichwort</span> <span class='sep'>&middot;</span> <span class='src'>Herkunft ungekl&#228;rt</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>29</div><div class='txt'><p>&bdquo;Man lernt nie aus.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>30</div><div class='txt'><p>&bdquo;Aus der Schule wird man nicht klug, sondern aus dem Leben.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>Schule</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>31</div><div class='txt'><p>&bdquo;Steter Tropfen h&#246;hlt den Stein.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#4f794222;color:#4f7942'>Arbeit</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>32</div><div class='txt'><p>&bdquo;Eile mit Weile.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#4f794222;color:#4f7942'>Arbeit</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>33</div><div class='txt'><p>&bdquo;Ordnung ist das halbe Leben.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#4f794222;color:#4f7942'>Arbeit</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>34</div><div class='txt'><p>&bdquo;Anfangen ist leicht, dranbleiben eine Kunst.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#4f794222;color:#4f7942'>Arbeit</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>35</div><div class='txt'><p>&bdquo;Wer anderen eine Grube gr&#228;bt, f&#228;llt selbst hinein.&ldquo;</p><div class='meta'><span class='who'>deutsches Sprichwort</span><span class='tag' style='background:#4f794222;color:#4f7942'>Arbeit</span></div></div></div>
+
+<p class="note">Eine Momentaufnahme der Wand zu Hause. 35 Aphorismen. 5 Dezember 2026</p>
+
+</div><p id='none' style='display:none'>Hier ist noch nichts.</p>
+<script>
+var cards=[].slice.call(document.querySelectorAll(".card")),kind="all",cat="",term="";
+function show(){var k=0;cards.forEach(function(c){
+ var t=c.querySelector(".txt").textContent.toLowerCase();
+ var ok=(kind=="all"||c.dataset.o==kind)&&(!cat||c.dataset.c==cat)&&(!term||t.indexOf(term)>-1);
+ c.style.display=ok?"":"none";if(ok)k++});
+ var e=document.getElementById("none");if(e)e.style.display=k?"none":""}
+document.querySelectorAll(".kind").forEach(function(b){b.onclick=function(){
+ document.querySelectorAll(".kind").forEach(function(x){x.className="kind"});
+ b.className="kind on";kind=b.dataset.o;show()}});
+document.querySelectorAll(".chip").forEach(function(b){b.onclick=function(){
+ document.querySelectorAll(".chip").forEach(function(x){x.className="chip"});
+ b.className="chip on";cat=b.dataset.c;show()}});
+var q=document.getElementById("q"),f=document.getElementById("f");
+function go(){term=(q.value||"").toLowerCase().trim();show()}
+if(f)f.onclick=go; if(q)q.oninput=go;
+var s=document.querySelector("a[data-d]");
+if(s)s.onclick=function(e){
+ if(!this.dataset.d)return;
+ e.preventDefault();
+ this.href="mailto:"+this.dataset.u+"@"+this.dataset.d+"?subject="+encodeURIComponent(this.dataset.s);
+ this.textContent=this.dataset.u+"@"+this.dataset.d;
+ this.removeAttribute("data-u");this.removeAttribute("data-d");
+};
+</script></body></html>

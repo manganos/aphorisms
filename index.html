@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aphorisms</title><style>
+ body{margin:0;background:#f6f4ef;color:#22211f;font:17px/1.6 Georgia,"Times New Roman",serif}
+ .wrap{max-width:47rem;margin:0 auto;padding:1.4rem 1.1rem 4rem}
+ .head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+ h1{font-size:2.1rem;margin:0;line-height:1.15}
+ .sub{color:#6d6a64;margin:.25rem 0 0;font-size:.93rem;max-width:26rem}
+ .tools{text-align:right;flex-shrink:0}
+ a.lang{display:inline-block;margin:0 .25rem .3rem 0;padding:.25rem .6rem;border-radius:999px;text-decoration:none;
+        font:600 12px/1.4 "Segoe UI",system-ui,sans-serif;background:#e8e4dc;color:#4a4844}
+ a.lang.on{background:#22211f;color:#fff}
+ a.acc{display:inline-block;font:600 12px/1.4 "Segoe UI",sans-serif;color:#6d6a64;text-decoration:none;
+       border-bottom:1px solid #cfcabf}
+ a.acc:hover{color:#22211f;border-bottom-color:#22211f}
+ .filters{margin:1.1rem 0 0}
+ .fl{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:0 0 .45rem}
+ .fl>span.lab{font:700 11px/1 "Segoe UI",sans-serif;color:#8a8680;text-transform:uppercase;letter-spacing:.07em;
+              min-width:3.2rem}
+ a.kind{display:inline-block;padding:.32rem .8rem;text-decoration:none;background:#e5e1d8;color:#33322f;
+        font:600 13px/1.4 "Segoe UI",sans-serif}
+ a.kind:first-of-type{border-radius:4px 0 0 4px}
+ a.kind:last-of-type{border-radius:0 4px 4px 0}
+ a.kind.on{background:#2c4550;color:#fff}
+ a.chip{display:inline-block;margin:0 .25rem 0 0;padding:.28rem .7rem;border-radius:999px;text-decoration:none;
+        background:#e8e4dc;color:#33322f;font:600 12px/1.4 "Segoe UI",sans-serif}
+ a.chip.on{background:#22211f;color:#fff}
+ /* white on this gold is 2.42:1, unreadable on a phone outdoors. Dark ink on
+    the same gold is 6.65:1. Hover flips to dark gold with white ink, 4.9:1 */
+ a.act{display:inline-block;padding:.3rem .9rem;border-radius:999px;text-decoration:none;background:#c9a227;
+       color:#22211f;font:700 12px/1.4 "Segoe UI",sans-serif;letter-spacing:.03em}
+ a.act:hover{background:#8a6d1f;color:#fff}
+ a.act.back{background:#e8e4dc;color:#4a4844}
+ a.act.back:hover{background:#22211f;color:#fff}
+ .srch{display:flex;gap:.5rem;margin:1rem 0 1.2rem}
+ .srch input{flex:1;max-width:24rem;font:15px/1.4 "Segoe UI",sans-serif;padding:.4rem .6rem;
+             border:1px solid #cfcabf;border-radius:3px;background:#fff}
+ button,.btn{font:600 14px/1 "Segoe UI",sans-serif;padding:.5rem .95rem;border:0;border-radius:3px;
+             background:#22211f;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+ .card{display:flex;gap:.85rem;background:#fff;border-left:4px solid #999;padding:.75rem .9rem;
+       margin:0 0 .55rem;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+ .own{background:#fffdf5;border-left-style:dashed}
+ .rank{flex:0 0 1.6rem;text-align:right;font:700 13px/1.6 "Segoe UI",sans-serif;color:#6d6a64}
+ .rank.top{color:#b8860b}
+ .txt{flex:1;min-width:0}
+ .txt p{margin:0 0 .3rem;font-size:1.16rem;line-height:1.45}
+ .who{font:600 13px/1.5 "Segoe UI",system-ui,sans-serif;color:#4a4844;letter-spacing:.02em}
+ .sep{color:#b9b4aa;font-size:13px}
+ .src{color:#7a766f;font:italic 13px/1.5 Georgia,"Times New Roman",serif}
+ .tag{display:inline-block;margin-left:.4rem;padding:.1rem .5rem;border-radius:999px;
+      font:600 11px/1.6 "Segoe UI",sans-serif}
+ .side{flex:0 0 8.6rem;text-align:right}
+ .avg{font:700 14px/1.4 "Segoe UI",sans-serif;color:#8a6d1f;white-space:nowrap}
+ .avg .st{font-size:15px;letter-spacing:.05em}
+ .cnt{font:11px/1.4 "Segoe UI",sans-serif;color:#6d6a64}
+ .none{font:11px/1.4 "Segoe UI",sans-serif;color:#b9b4aa}
+ .pick{margin-top:.35rem;white-space:nowrap}
+ .pick span{display:block;font:10px/1.4 "Segoe UI",sans-serif;color:#6d6a64;text-transform:uppercase;letter-spacing:.06em}
+ .pick a{display:inline-block;width:1.55rem;padding:.2rem 0;margin-top:.15rem;border:1px solid #d8d3c8;border-radius:3px;
+         background:#faf8f4;color:#8a6d1f;font:700 12px/1 "Segoe UI",sans-serif;text-decoration:none;text-align:center}
+ .pick a:hover{border-color:#c9a227;background:#fdf6e3}
+ .pick a.hit{background:#c9a227;border-color:#c9a227;color:#22211f}
+ .delrow{margin-top:.4rem}
+ .del{color:#b04a5f;text-decoration:none;font:11px/1.4 "Segoe UI",sans-serif;border-bottom:1px solid #e8cdd2}
+ .del:hover{color:#8f3244;border-bottom-color:#8f3244}
+ .badge{display:inline-block;margin-top:.4rem;padding:.12rem .55rem;border-radius:999px;
+        font:700 10px/1.7 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+ .badge.new{background:#e6efe4;color:#3f6335}
+ .badge.sim{background:#fbf1d8;color:#8a6d1f}
+ .badge.known{background:#f6e3e6;color:#8f3244}
+ .badge.none{background:#eae7e1;color:#6d6a64}
+ .echo{margin-top:.3rem;font:italic 12px/1.5 Georgia,"Times New Roman",serif;color:#7a766f}
+ .date{font:11px/1.5 "Segoe UI",sans-serif;color:#8a8680}
+ .kindhint{margin:.5rem 0 0;font:italic 13px/1.5 Georgia,serif;color:#7a766f}
+ form.panel{background:#fff;padding:.9rem 1rem;margin:0 0 1.1rem;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+ form.panel h2{margin:0 0 .15rem;font:700 15px/1.4 "Segoe UI",sans-serif}
+ form.panel .hint{margin:0 0 .4rem;color:#6d6a64;font-size:.88rem}
+ form.panel label{display:block;font:600 11px/1.4 "Segoe UI",sans-serif;color:#4a4844;margin-top:.5rem;
+                  text-transform:uppercase;letter-spacing:.05em}
+ form.panel input,form.panel select,form.panel textarea{font:15px/1.4 "Segoe UI",sans-serif;padding:.4rem .6rem;
+             border:1px solid #cfcabf;border-radius:3px;width:100%;box-sizing:border-box;margin:.15rem 0 0;background:#fff}
+ .note{color:#8a8680;font-size:.82rem;margin:1.5rem 0 0;border-top:1px solid #ddd8cf;padding-top:.7rem}
+ .err{background:#f6e3e6;border-left:4px solid #b04a5f;padding:.6rem 1rem;margin:0 0 1rem}
+ .ok{background:#e6efe4;border-left:4px solid #4f7942;padding:.6rem 1rem;margin:0 0 1rem}
+ @media (max-width:34rem){ .card{flex-wrap:wrap} .side{flex:1 1 100%;text-align:left;display:flex;gap:.8rem;align-items:center}
+                          .pick{margin-top:0} .pick span{display:inline;margin-right:.4rem} .sub{max-width:none} }
+</style></head>
+<body><div class="wrap">
+<div class="head">
+ <div><h1>Aphorisms</h1><p class="sub">Short things worth keeping, gathered in one place.</p></div>
+ <div class="tools"><a class='lang on' href='./index.html'>English</a><a class='lang' href='./de.html'>Deutsch</a></div>
+</div>
+<div class="filters">
+ <div class="fl"><span class="lab">Kind</span><a class='kind on' data-o='all'>All</a><a class='kind' data-o='classic'>Well known</a><a class='kind' data-o='own'>Own work</a></div>
+ <div class="fl"><span class="lab">Topic</span><a class='chip on' data-c=''>All</a><a class='chip' data-c='life'>Life</a><a class='chip' data-c='work'>Work</a><a class='chip' data-c='school'>School</a><a class='chip' data-c='kitchen'>Kitchen</a><a class='chip' data-c='love'>Love</a><a class='chip' data-c='religion'>Religion</a></div>
+</div>
+<div class="srch"><input id="q" placeholder="search the aphorisms"><button id="f" type="button">find</button></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>1</div><div class='txt'><p>&bdquo;The unexamined life is not worth living.&ldquo;</p><div class='meta'><span class='who'>Socrates</span> <span class='sep'>&middot;</span> <span class='src'>in Plato&#39;s Apology</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>2</div><div class='txt'><p>&bdquo;Life can only be understood backwards, but it must be lived forwards.&ldquo;</p><div class='meta'><span class='who'>Kierkegaard</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>3</div><div class='txt'><p>&bdquo;No man ever steps in the same river twice.&ldquo;</p><div class='meta'><span class='who'>Heraclitus</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>4</div><div class='txt'><p>&bdquo;He who has a why to live can bear almost any how.&ldquo;</p><div class='meta'><span class='who'>Nietzsche</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div></div></div>
+<div class='card' data-c='life' data-o='classic' style='border-left-color:#6b6b6b'><div class='rank'>5</div><div class='txt'><p>&bdquo;Time is the longest distance between two places.&ldquo;</p><div class='meta'><span class='who'>Tennessee Williams</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>6</div><div class='txt'><p>&bdquo;The discovery of a new dish does more for the happiness of the human race than the discovery of a star.&ldquo;</p><div class='meta'><span class='who'>Brillat-Savarin</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>7</div><div class='txt'><p>&bdquo;Tell me what you eat, and I will tell you what you are.&ldquo;</p><div class='meta'><span class='who'>Brillat-Savarin</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>8</div><div class='txt'><p>&bdquo;One cannot think well, love well, sleep well, if one has not dined well.&ldquo;</p><div class='meta'><span class='who'>Virginia Woolf</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>9</div><div class='txt'><p>&bdquo;A good cook changes his saucepan more often than his principles.&ldquo;</p><div class='meta'><span class='who'>Alphonse Allais</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div></div></div>
+<div class='card' data-c='kitchen' data-o='classic' style='border-left-color:#c2703d'><div class='rank'>10</div><div class='txt'><p>&bdquo;Good food is the foundation of genuine happiness.&ldquo;</p><div class='meta'><span class='who'>Auguste Escoffier</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>11</div><div class='txt'><p>&bdquo;Love is not love which alters when it alteration finds.&ldquo;</p><div class='meta'><span class='who'>Shakespeare</span> <span class='sep'>&middot;</span> <span class='src'>Sonnet 116</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>12</div><div class='txt'><p>&bdquo;Absence diminishes small loves and increases great ones, as the wind blows out the candle and fans the fire.&ldquo;</p><div class='meta'><span class='who'>La Rochefoucauld</span> <span class='sep'>&middot;</span> <span class='src'>Maxims</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>13</div><div class='txt'><p>&bdquo;To love at all is to be vulnerable.&ldquo;</p><div class='meta'><span class='who'>C. S. Lewis</span> <span class='sep'>&middot;</span> <span class='src'>The Four Loves</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>14</div><div class='txt'><p>&bdquo;Where there is love there is life.&ldquo;</p><div class='meta'><span class='who'>Mahatma Gandhi</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div></div></div>
+<div class='card' data-c='love' data-o='classic' style='border-left-color:#b04a5f'><div class='rank'>15</div><div class='txt'><p>&bdquo;To love another person is to see the sun at midnight.&ldquo;</p><div class='meta'><span class='who'>Victor Hugo</span> <span class='sep'>&middot;</span> <span class='src'>Les Miserables</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div></div></div>
+<div class='card own' data-c='life' data-o='own' style='border-left-color:#6b6b6b'><div class='rank'>16</div><div class='txt'><p>&bdquo;A tool is only as honest as the hand that leaves it clean.&ldquo;</p><div class='meta'><span class='who'>the workshop</span><span class='tag' style='background:#6b6b6b22;color:#6b6b6b'>Life</span></div><div class='badge new'>no hit in Wikiquote</div></div></div>
+<div class='card own' data-c='kitchen' data-o='own' style='border-left-color:#c2703d'><div class='rank'>17</div><div class='txt'><p>&bdquo;A recipe is a letter from someone who was hungry before you.&ldquo;</p><div class='meta'><span class='who'>the kitchen</span><span class='tag' style='background:#c2703d22;color:#c2703d'>Kitchen</span></div><div class='badge new'>no hit in Wikiquote</div></div></div>
+<div class='card own' data-c='school' data-o='own' style='border-left-color:#3d7ea6'><div class='rank'>18</div><div class='txt'><p>&bdquo;The question you are afraid to ask is the one you most need.&ldquo;</p><div class='meta'><span class='who'>the classroom</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div><div class='badge new'>no hit in Wikiquote</div></div></div>
+<div class='card own' data-c='love' data-o='own' style='border-left-color:#b04a5f'><div class='rank'>19</div><div class='txt'><p>&bdquo;Love is the only thing that grows when you give it away.&ldquo;</p><div class='meta'><span class='who'>the family</span><span class='tag' style='background:#b04a5f22;color:#b04a5f'>Love</span></div><div class='badge known'>someone has said this before</div><div class='echo'>&bdquo;Love is the only thing that grows when you give it away.&ldquo; &middot; Leo Buscaglia</div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>20</div><div class='txt'><p>&bdquo;You shall walk humbly with your God.&ldquo;</p><div class='meta'><span class='who'>Micah 6:8</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Religion</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>21</div><div class='txt'><p>&bdquo;The Kingdom of God is within you.&ldquo;</p><div class='meta'><span class='who'>Luke 17:21</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Religion</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>22</div><div class='txt'><p>&bdquo;You have made us for yourself, and our heart is restless until it rests in you.&ldquo;</p><div class='meta'><span class='who'>Augustine</span> <span class='sep'>&middot;</span> <span class='src'>Confessions I</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Religion</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>23</div><div class='txt'><p>&bdquo;The fear of the Lord is the beginning of wisdom.&ldquo;</p><div class='meta'><span class='who'>Proverbs 9:10</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Religion</span></div></div></div>
+<div class='card' data-c='religion' data-o='classic' style='border-left-color:#7b5ea7'><div class='rank'>24</div><div class='txt'><p>&bdquo;God is nowhere; God is now here.&ldquo;</p><div class='meta'><span class='who'>Benjamin Disraeli</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#7b5ea722;color:#7b5ea7'>Religion</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>25</div><div class='txt'><p>&bdquo;Education is the kindling of a flame, not the filling of a vessel.&ldquo;</p><div class='meta'><span class='who'>Socrates</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>26</div><div class='txt'><p>&bdquo;Tell me and I forget. Teach me and I remember. Involve me and I learn.&ldquo;</p><div class='meta'><span class='who'>Benjamin Franklin</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>27</div><div class='txt'><p>&bdquo;The roots of education are bitter, but the fruit is sweet.&ldquo;</p><div class='meta'><span class='who'>Aristotle</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>28</div><div class='txt'><p>&bdquo;It is the mark of an educated mind to be able to entertain a thought without accepting it.&ldquo;</p><div class='meta'><span class='who'>Aristotle</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div></div></div>
+<div class='card' data-c='school' data-o='classic' style='border-left-color:#3d7ea6'><div class='rank'>29</div><div class='txt'><p>&bdquo;I never let my schooling interfere with my education.&ldquo;</p><div class='meta'><span class='who'>Mark Twain</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#3d7ea622;color:#3d7ea6'>School</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>30</div><div class='txt'><p>&bdquo;Well begun is half done.&ldquo;</p><div class='meta'><span class='who'>Aristotle</span><span class='tag' style='background:#4f794222;color:#4f7942'>Work</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>31</div><div class='txt'><p>&bdquo;Do what you can, with what you have, where you are.&ldquo;</p><div class='meta'><span class='who'>Theodore Roosevelt</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#4f794222;color:#4f7942'>Work</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>32</div><div class='txt'><p>&bdquo;Little strokes fell great oaks.&ldquo;</p><div class='meta'><span class='who'>Benjamin Franklin</span><span class='tag' style='background:#4f794222;color:#4f7942'>Work</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>33</div><div class='txt'><p>&bdquo;The secret of getting ahead is getting started.&ldquo;</p><div class='meta'><span class='who'>Mark Twain</span> <span class='sep'>&middot;</span> <span class='src'>attributed</span><span class='tag' style='background:#4f794222;color:#4f7942'>Work</span></div></div></div>
+<div class='card' data-c='work' data-o='classic' style='border-left-color:#4f7942'><div class='rank'>34</div><div class='txt'><p>&bdquo;The best way to do great work is to love what you do.&ldquo;</p><div class='meta'><span class='who'>Steve Jobs</span> <span class='sep'>&middot;</span> <span class='src'>Stanford 2005</span><span class='tag' style='background:#4f794222;color:#4f7942'>Work</span></div></div></div>
+
+<p class="note">A copy of the wall at home. 34 aphorisms. 5 December 2026</p>
+
+</div><p id='none' style='display:none'>Nothing here yet.</p>
+<script>
+var cards=[].slice.call(document.querySelectorAll(".card")),kind="all",cat="",term="";
+function show(){var k=0;cards.forEach(function(c){
+ var t=c.querySelector(".txt").textContent.toLowerCase();
+ var ok=(kind=="all"||c.dataset.o==kind)&&(!cat||c.dataset.c==cat)&&(!term||t.indexOf(term)>-1);
+ c.style.display=ok?"":"none";if(ok)k++});
+ var e=document.getElementById("none");if(e)e.style.display=k?"none":""}
+document.querySelectorAll(".kind").forEach(function(b){b.onclick=function(){
+ document.querySelectorAll(".kind").forEach(function(x){x.className="kind"});
+ b.className="kind on";kind=b.dataset.o;show()}});
+document.querySelectorAll(".chip").forEach(function(b){b.onclick=function(){
+ document.querySelectorAll(".chip").forEach(function(x){x.className="chip"});
+ b.className="chip on";cat=b.dataset.c;show()}});
+var q=document.getElementById("q"),f=document.getElementById("f");
+function go(){term=(q.value||"").toLowerCase().trim();show()}
+if(f)f.onclick=go; if(q)q.oninput=go;
+var s=document.querySelector("a[data-d]");
+if(s)s.onclick=function(e){
+ if(!this.dataset.d)return;
+ e.preventDefault();
+ this.href="mailto:"+this.dataset.u+"@"+this.dataset.d+"?subject="+encodeURIComponent(this.dataset.s);
+ this.textContent=this.dataset.u+"@"+this.dataset.d;
+ this.removeAttribute("data-u");this.removeAttribute("data-d");
+};
+</script></body></html>
